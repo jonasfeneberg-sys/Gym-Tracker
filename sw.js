@@ -1,10 +1,10 @@
 // Bump this version whenever you change files, so old caches are cleared.
-const CACHE_NAME = "loadr-cache-v7";
+const CACHE_NAME = "loadr-cache-v8";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./loadr.css?v=7",
-  "./loadr.js?v=7",
+  "./loadr.css?v=8",
+  "./loadr.js?v=8",
   "./manifest.json",
   "./fonts/caudex-latin-400-normal.woff2",
   "./fonts/caudex-latin-700-normal.woff2",
